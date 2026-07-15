@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ec014/v1
 canonical_location: https://kanripo.org/bkk/KR3ec014/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 紹興本草
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ec014_001.yaml
     hash: sha256:9baa46bf94f32f391ec733aade6df33fe87ea1707ae837843e0d5b8a9bcdb57a
 table_of_contents: []
-hash: sha256:1a00d6d224356ba7234cd1822768573b652b27861a425bd9b16cf90af7bd0275
+hash: sha256:9faa12b0f1bec79e0dc5b7300daad1bccf1b4c834bd65d929f20ca49bc01680e
